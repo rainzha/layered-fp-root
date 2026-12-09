@@ -3,9 +3,9 @@ package org.rainzha.hexbook.domain
 import java.util.UUID
 
 /** Strongly-typed identifiers (opaque). No ZIO / no I/O in this module. */
-opaque type CustomerId <: String = String
+opaque type CustomerId <: String     = String
 opaque type SubscriptionId <: String = String
-opaque type PlanId <: String = String
+opaque type PlanId <: String         = String
 
 object CustomerId:
   def fromString(s: String): Either[String, CustomerId] =
