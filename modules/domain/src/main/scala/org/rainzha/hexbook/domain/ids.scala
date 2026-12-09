@@ -15,7 +15,7 @@ object CustomerId:
   def unsafe(s: String): CustomerId = s
 
 object SubscriptionId:
-  def fromUUID(uuid: UUID): SubscriptionId = uuid.toString
+  def fromUuid(uuid: UUID): SubscriptionId = uuid.toString
 
   def fromString(s: String): Either[String, SubscriptionId] =
     scala.util.Try(UUID.fromString(s.trim))
