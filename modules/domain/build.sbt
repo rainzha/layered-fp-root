@@ -1,2 +1,5 @@
 name := "domain"
-scalaVersion := "3.9.0"
+
+libraryDependencies ++= Seq(
+  "org.scalameta" %% "munit" % "1.3.6" % Test
+)

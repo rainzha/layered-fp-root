@@ -1,4 +1,4 @@
-scalaVersion := "3.9.0"
+ThisBuild / scalaVersion := "3.9.0"
 
 lazy val root = rootProject
   .aggregate(domain)
@@ -10,10 +10,3 @@ lazy val root = rootProject
 
 lazy val domain = project
   .in(file("modules/domain"))
-  .settings(
-    name := "domain",
-    scalaVersion := "3.9.0",
-    libraryDependencies ++= Seq(
-      // 后续MUnit再加
-    )
-  )
